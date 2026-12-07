@@ -1,0 +1,26 @@
+Package: StojanovicWorldPopulation
+Type: Package
+Title: World population and FIFA World Cup data
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Leontina", "Stojanovic",
+      email = "ls2834@nau.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Provides statistics for FIFA World Cup data and contains
+    world population data. Additionally, includes a function to create
+    population graphs for individual countries from 1950 to 2020.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: 
+    dplyr,
+    ggplot2
+Config/roxygen2/version: 8.1.1
